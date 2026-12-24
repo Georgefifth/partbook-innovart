@@ -1,0 +1,19 @@
+:root {
+  --bg-canvas: #f4f1eb;
+  --bg-surface: #fffefa;
+  --border-subtle: #dbd6cb;
+  --text-primary: #292320;
+  --text-muted: #675f58;
+  --accent-primary: #942c42;
+  --accent-primary-ink: #ffffff;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "DM Sans Variable", sans-serif;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+}
