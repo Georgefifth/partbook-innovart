@@ -185,7 +185,7 @@ export default function App() {
 
   const [notice, setNotice] = useState('');
   const handleRecast = () => {
-    setNotice('Cast updated. Pinned parts stay in place.');
+    setNotice(pins.size ? 'Cast updated. Pinned parts stayed in place.' : 'Cast updated.');
     setTimeout(() => setNotice(''), 2200);
     castNow(scriptText, readerCount, pins, assignment);
   };

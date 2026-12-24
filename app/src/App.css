@@ -338,19 +338,19 @@ select {
   background: #942c42;
 }
 .swatch-1 {
-  background: #2c5f94;
+  background: #42627b;
 }
 .swatch-2 {
-  background: #4b942c;
+  background: #54735c;
 }
 .swatch-3 {
-  background: #94792c;
+  background: #7f6135;
 }
 .swatch-4 {
-  background: #5f2c94;
+  background: #705273;
 }
 .swatch-5 {
-  background: #2c9488;
+  background: #376967;
 }
 
 .conflict-marker {
@@ -473,7 +473,7 @@ dialog .footer {
   display: block;
   font-weight: 500;
   width: 100%;
-  font-size: 13px;
+  font-size: 14px;
 }
 .line,
 .line-direction {
@@ -587,7 +587,7 @@ dialog .footer {
   gap: 5px;
   align-items: center;
   margin-right: 10px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .totals .reader-swatch {
   width: 10px;
@@ -768,7 +768,7 @@ dialog .footer {
     flex-wrap: wrap;
   }
   .totals {
-    font-size: 13px;
+    font-size: 14px;
     margin: 0;
   }
   .line-speaker {
@@ -905,4 +905,33 @@ dialog .footer {
     border-color: transparent;
     background: var(--bg-canvas);
   }
+}
+
+/* Use the paper and ink palette for feedback, keeping color for ownership. */
+.notice:not(:empty) {
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-primary);
+  box-shadow: 0 4px 18px #29232019;
+  width: max-content;
+  max-width: 90vw;
+  font-size: 16px;
+  pointer-events: none;
+}
+.rail .conflicts-zero {
+  color: var(--text-muted);
+  background: none;
+  padding: 0;
+}
+.rail .conflicts-zero svg {color: var(--accent-primary)}
+.reader-swatch {border-radius: 50%; width: 11px; height: 11px; border: 0}
+.role-name .reader-swatch {display: none}
+.reader-1 {background: #edf1f5}
+.reader-2 {background: #eff3eb}
+.line.reader-0 {border-color: var(--accent-primary)}
+.line.reader-1 {border-color: #42627b}
+.line.reader-2 {border-color: #54735c}
+@media screen and (max-width:740px){
+  .rail section:nth-child(3)>div:last-child {gap: 4px 16px}
 }
